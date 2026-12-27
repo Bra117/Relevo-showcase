@@ -20,7 +20,7 @@
 
 > 🔒 **El código fuente de este proyecto es privado.** Este repositorio es una vista general (arquitectura, funciones, capturas) para portafolio. El código está disponible bajo solicitud en una entrevista.
 
-En producción: **Relevo Gym `0.58.6`** y **Relevo Nutrición `1.1.1`** (proyecto empezado en octubre de 2026). APKs directos desde la web; Google Play en prueba cerrada.
+En producción: **Relevo Gym `0.58.6`** y **Relevo Nutrición `1.2.0`** (proyecto empezado en octubre de 2026). APKs directos desde la web; Google Play en prueba cerrada.
 
 ---
 
@@ -57,7 +57,7 @@ En producción: **Relevo Gym `0.58.6`** y **Relevo Nutrición `1.1.1`** (proyect
 - **Motor de progresión y Campana de Kronno:** 6 modelos (lineal, doble, ondulante, por bloques, triple y densidad) + bandeja unificada en la **Campana de Kronno** con filtros (**Todas, Alertas, Rutina, Sueño, Ejercicios**) y **60 estudios citados**.
 - **Discos por lado, gráficas de fuerza y descanso:** calculadora visual de discos, evolución de peso máx. y 1RM con `fl_chart`, dictado por voz, días de descanso fijo, días ligeros, descarga y pausa justificada.
 
-**Relevo Nutrición (`1.1.1`)**
+**Relevo Nutrición (`1.2.0`)**
 
 - **Sincronización automática con Relevo Gym:** lee peso corporal, entreno en gym o casa (`+100` / `+140` / `+220 kcal` en carbohidratos) y alerta si dormiste menos de `6 h`.
 - **Calculadora de metas y diario completo:** ecuación **Mifflin-St Jeor**, multiplicadores de porción (`0.5×–3×`), catálogo de `41+` alimentos Latam/USDA, creación de alimentos propios, combos rápidos, hidratación (`2500 ml`) e historial semanal.
