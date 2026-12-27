@@ -1,24 +1,26 @@
 <p align="center">
-  <img src="icon.png" width="96" alt="Relevo" />
+  <img src="icon.png" width="96" alt="Relevo Gym" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="nutricion-icon.png" width="96" alt="Relevo Nutrición" />
 </p>
 
-<h1 align="center">Relevo</h1>
+<h1 align="center">Relevo Gym &amp; Relevo Nutrición</h1>
 
 <p align="center"><b>Cada semana un poco más. Juntos.</b></p>
 
 <p align="center">
-  App de entrenamiento de fuerza para grupos de amigos:<br/>
-  cada quien con su peso, todos compitiendo contra sí mismos, y un coach que cita estudios.
+  Ecosistema fitness offline-first: <b>Relevo Gym</b> (entrenamiento de fuerza en grupo y comunidad con ranking verificable en vídeo) + <b>Relevo Nutrición</b> (diario de comidas, hidratación y macros sincronizados con tu entreno y sueño).
 </p>
 
 <p align="center">
-  <a href="https://relevo.webtrader.trade">🔗 Sitio del proyecto</a> ·
-  <a href="https://webtrader.trade/relevo/">👥 Página para usuarios</a>
+  <a href="https://relevo.webtrader.trade">🔗 Sitio del proyecto (Vercel)</a> ·
+  <a href="https://webtrader.trade/relevo/">🏋️ Web Relevo Gym</a> ·
+  <a href="https://webtrader.trade/relevo/nutricion/">🥗 Web Relevo Nutrición</a>
 </p>
 
 > 🔒 **El código fuente de este proyecto es privado.** Este repositorio es una vista general (arquitectura, funciones, capturas) para portafolio. El código está disponible bajo solicitud en una entrevista.
 
-En producción, versión 0.49.0 (proyecto empezado en octubre de 2026). APK desde la página; Google Play en prueba cerrada.
+En producción: **Relevo Gym `0.58.6`** y **Relevo Nutrición `1.1.1`** (proyecto empezado en octubre de 2026). APKs directos desde la web; Google Play en prueba cerrada.
 
 ---
 
@@ -31,67 +33,58 @@ En producción, versión 0.49.0 (proyecto empezado en octubre de 2026). APK desd
   <img src="screenshots/05-grupo-en-vivo.png" width="240" />
   <img src="screenshots/06-mi-equipo.png" width="240" />
   <img src="screenshots/07-liga.png" width="240" /><br/>
+  <img src="screenshots/17-comunidad-salas.png" width="240" />
+  <img src="screenshots/18-comunidad-ranking.png" width="240" />
+  <img src="screenshots/15-campana-kronno.png" width="240" /><br/>
+  <img src="screenshots/16-en-casa.png" width="240" />
   <img src="screenshots/04-progreso.png" width="240" />
-  <img src="screenshots/10-musculos-del-dia.png" width="240" />
-  <img src="screenshots/11-sueno.png" width="240" /><br/>
   <img src="screenshots/13-manual-musculos.png" width="240" />
-  <img src="screenshots/08-hoy-claro.png" width="240" />
 </p>
 
-<sub>Las capturas salen de la app real, generadas automáticamente en un test de Flutter (golden tests).</sub>
+<sub>Las capturas salen de la app real, generadas automáticamente en pruebas de Flutter (golden tests).</sub>
 
 ## Qué hace
 
-**Para entrenar en grupo**
+**Relevo Gym (`0.58.6`)**
 
-- **Entreno en vivo**, en el mismo gimnasio o en gimnasios distintos: una persona crea la sesión y los demás entran con un código. La app lleva los turnos en la máquina, el ritmo de cada quien o un **circuito intercalado** (el descanso de uno es el trabajo del otro).
-- **Competencia justa:** cada quien se compara consigo mismo. Los **Puntos de Relevo** premian entrenar, cumplir series, romper récords y ser constante; el peso no da puntos.
-- **La antorcha:** una racha de todo el equipo que se mantiene encendida mientras cada quien entrene en la semana.
-- **Mi equipo:** liga semanal (una carrera en una pista), duelo de mejora, récords del mes, entrenos compartidos y rutina del equipo.
-- **Reto entre equipos:** una semana contra otro equipo; gana el que más entrena y más entrena junto en vivo, dividido entre los miembros para que uno chico compita igual que uno grande.
-- **Compartir en historias:** al terminar, una imagen vertical para Instagram, TikTok o WhatsApp.
+- **Entreno en vivo:** una persona crea la sesión y los demás entran con un código, en el mismo gimnasio o en distintos (turnos en máquina, simultáneo o circuito intercalado con Socket.IO).
+- **Competencia justa y Mi equipo:** Puntos de Relevo sin premiar los kilos absolutos, antorcha semanal, liga, duelo de mejora, retos entre equipos y tarjetas verticales para compartir.
+- **Comunidad y Ranking verificable:** salas por gimnasio, torneo y global con fotos con zoom, ❤️ y rutinas importables en un toque; ranking con buscador por músculo/ejercicio, reproductor interno con compresión 720p, código del día y verificación en dos niveles (**Gym + Global**).
+- **Gym, Modo En casa y Rutinas:** alterna entre gimnasio y casa sin perder tu rotación, biseries planificadas, historial de rutinas anteriores e importación CSV de Hevy y Strong.
+- **Motor de progresión y Campana de Kronno:** 6 modelos (lineal, doble, ondulante, por bloques, triple y densidad) + bandeja unificada en la **Campana de Kronno** con filtros (**Todas, Alertas, Rutina, Sueño, Ejercicios**) y **60 estudios citados**.
+- **Discos por lado, gráficas de fuerza y descanso:** calculadora visual de discos, evolución de peso máx. y 1RM con `fl_chart`, dictado por voz, días de descanso fijo, días ligeros, descarga y pausa justificada.
 
-**Para cada persona**
+**Relevo Nutrición (`1.1.1`)**
 
-- **Motor de progresión** con 6 modelos (lineal, doble, ondulante, por bloques, triple y densidad) que calcula la próxima sesión y explica cada decisión en lenguaje normal.
-- **Kronno, el coach:** consejos tras cada serie, al terminar y al armar la rutina, cada uno con el estudio del que sale (53 fuentes). Sin estudio, no hay consejo ni número.
-- **Primer día sin adivinar:** la primera serie es de tanteo y con ella se calcula el peso del resto.
-- **Día ligero y semana de descarga:** en un día ligero Kronno baja el peso y las series; cuenta como entrenado, pero no para la progresión.
-- **Tu año:** calendario del mes con los días seguidos unidos como un testigo, o un anillo de 53 semanas.
-- **Rangos y medallas:** tu rango es el disco que levantas (de 5 a 25 kg) y 7 medallas de 5 niveles.
-- **Dictado por voz** de las series ("20 kilos 12 repeticiones"), peso corporal, proteína y sueño.
-- **Mapa muscular**, volumen semanal por músculo y proyección del 1RM.
-- **Funciona sin internet:** todo se guarda en el teléfono y se sincroniza cuando hay conexión.
-- Diseño propio con los colores de los discos de competencia, tema oscuro y claro, widget de Android y notificaciones.
+- **Sincronización automática con Relevo Gym:** lee peso corporal, entreno en gym o casa (`+100` / `+140` / `+220 kcal` en carbohidratos) y alerta si dormiste menos de `6 h`.
+- **Calculadora de metas y diario completo:** ecuación **Mifflin-St Jeor**, multiplicadores de porción (`0.5×–3×`), catálogo de `41+` alimentos Latam/USDA, creación de alimentos propios, combos rápidos, hidratación (`2500 ml`) e historial semanal.
+- **Transparencia y monetización híbrida:** fuentes alimenticias visibles (**USDA FoodData Central**, **INN / INCAP LATINFOODS**, **ISSN / Morton et al.**), anuncios **Google AdMob** discretos, vídeo recompensado `24 h` para ideas de menú y **Pase único sin anuncios** compartido con Relevo Gym.
 
 ## Arquitectura
 
 ```
- App Flutter (Android / iOS)                Backend
- ┌──────────────────────────┐               ┌──────────────────────────────┐
- │ Pantallas                │               │ Node.js + TypeScript         │
- │ Motor de progresión      │  REST + JWT   │ Express (cuentas, sync,      │
- │ y coach (Dart puro)      │◄─────────────►│ equipos, versión)            │
- │ SQLite + cola de sync    │  Socket.IO    │ Socket.IO (sesiones en vivo) │
- └──────────────────────────┘               │ PostgreSQL                   │
-                                            └──────────────────────────────┘
+ Apps Flutter (Relevo Gym + Nutrición)       Backend compartido
+ ┌──────────────────────────────────┐        ┌──────────────────────────────┐
+ │ SQLite + cola de sync (Gym)      │  REST  │ Node.js + TypeScript         │
+ │ SharedPreferences offline (Nutri)│◄──────►│ Express (auth JWT, sync,     │
+ │ Motor de progresión & Kronno     │ Socket │ ecosistema, comunidad, AdMob)│
+ └──────────────────────────────────┘        │ Socket.IO (en vivo)          │
+                                             │ PostgreSQL                   │
+                                             └──────────────────────────────┘
 ```
 
-- **Offline-first:** cada cambio se guarda en SQLite y deja una operación en una cola de salida, en la misma transacción. Un cambio solo sale de la cola cuando el servidor lo confirma.
-- **Sincronización incremental:** subida de cambios y bajada por versión (`desde=N`). En los conflictos gana el cambio más reciente, y los borrados son lógicos para que también viajen.
-- **Sesiones en vivo en tiempo real** con Socket.IO. Si se pierde la conexión, las series quedan en cola y se envían en orden al reconectar.
-- **Motor de progresión y coach aislados** en Dart puro, cubiertos con pruebas unitarias. Los puntos se calculan igual en la app y el servidor, con casos de prueba compartidos.
-- **Actualizaciones:** el servidor anuncia la versión publicada y la app muestra solo las novedades que no vio.
-- **Pruebas:** 42 archivos en la app (unitarias, de widgets y golden) y 14 en el backend, contra un PostgreSQL temporal.
+- **Offline-first:** cada cambio en Relevo Gym se guarda en SQLite con cola transaccional incremental; Relevo Nutrición persiste localmente por día, hidratación y platos propios sincronizando con `/api/ecosistema/*` y `/api/nutricion/*`.
+- **Seguridad y verificación:** JWT, validación de archivos multimedia por bytes mágicos y moderación en `/panel`.
+- **Pruebas automatizadas:** +460 pruebas en Relevo Gym, pruebas de widgets/lógica en Relevo Nutrición y 16 suites (`142` pruebas) de integración en backend contra PostgreSQL.
 
 ## Stack
 
 | Capa | Tecnologías |
 |---|---|
-| App | Flutter, Dart, sqflite (SQLite), socket_io_client, workmanager, flutter_local_notifications, awesome_notifications, speech_to_text, fl_chart |
+| Apps | Flutter, Dart, sqflite (SQLite), SharedPreferences, socket_io_client, workmanager, flutter_local_notifications, awesome_notifications, speech_to_text, fl_chart, video_player, google_mobile_ads |
 | Backend | Node.js, TypeScript, Express, Socket.IO, JWT |
 | Base de datos | PostgreSQL |
-| Pruebas | flutter_test (unitarias, de widgets y golden), pruebas de integración del backend |
+| Pruebas y Web | flutter_test (unitarias, widgets, golden), Vitest, Next.js (Vercel) |
 
 ---
 
