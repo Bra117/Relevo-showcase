@@ -38,7 +38,10 @@ En producción: **Relevo Gym `0.58.6`** y **Relevo Nutrición `1.1.1`** (proyect
   <img src="screenshots/15-campana-kronno.png" width="240" /><br/>
   <img src="screenshots/16-en-casa.png" width="240" />
   <img src="screenshots/04-progreso.png" width="240" />
-  <img src="screenshots/13-manual-musculos.png" width="240" />
+  <img src="screenshots/13-manual-musculos.png" width="240" /><br/>
+  <img src="screenshots/19-nutricion-hoy.png" width="240" />
+  <img src="screenshots/20-nutricion-alimentos.png" width="240" />
+  <img src="screenshots/21-nutricion-kronno.png" width="240" />
 </p>
 
 <sub>Las capturas salen de la app real, generadas automáticamente en pruebas de Flutter (golden tests).</sub>
